@@ -5,6 +5,7 @@ import About from './components/About';
 import Banner from './components/Banner';
 import Projects from './components/Projects';
 import ProfessionalProjects from './components/ProfessionalProjects';
+import GisShowcase from './components/GisShowcase';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import Navigation from './components/Navigation';
@@ -48,16 +49,17 @@ function App() {
             "#93c5fd",
             "#1e40af"
           ]}
-          waveWidth={30}
+          waveWidth={36}
           backgroundFill="#0a0a0a"
-          blur={8}
-          speed="fast"
-          waveOpacity={0.4}
+          blur={14}
+          speed="slow"
+          waveOpacity={0.16}
         />
         <Navigation />
         <Hero />
         <Banner />
         <ProfessionalProjects />
+        <GisShowcase />
         <Projects />
         <About />
         <Contact />

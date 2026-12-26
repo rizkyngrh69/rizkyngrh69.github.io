@@ -58,6 +58,20 @@ const Navigation: React.FC = () => {
             </Typography>
             <Typography 
               component="a" 
+              href="#gis-portfolio" 
+              sx={{ 
+                color: 'rgba(255, 255, 255, 0.7)', 
+                textDecoration: 'none', 
+                fontSize: '0.9rem',
+                fontWeight: 400,
+                transition: 'color 0.2s',
+                '&:hover': { color: 'white' } 
+              }}
+            >
+              GIS Portfolio ↗
+            </Typography>
+            <Typography 
+              component="a" 
               href="https://github.com/rizkyngrh23" 
               target="_blank" 
               sx={{ 

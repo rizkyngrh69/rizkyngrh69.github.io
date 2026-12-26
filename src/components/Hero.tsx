@@ -6,113 +6,91 @@ const Hero: React.FC = () => {
     <Box
       component="section"
       sx={{
-        minHeight: '100vh',
+        minHeight: '92vh',
         display: 'flex',
         flexDirection: 'column',
         justifyContent: 'center',
         background: 'transparent',
         position: 'relative',
         pt: { xs: 16, md: 20 },
-        pb: { xs: 4, md: 6 },
+        pb: { xs: 6, md: 8 },
       }}
     >
-      <Container disableGutters maxWidth={false} sx={{ maxWidth: '1000px', mx: 'auto', px: { xs: 2, md: 4 }, position: 'relative', zIndex: 10 }}>
-        <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, mb: { xs: 3, md: 4 } }}>
-          <Typography
-            sx={{
-              fontSize: { xs: '0.95rem', md: '1rem' },
-              color: 'rgba(255, 255, 255, 0.7)',
-              fontWeight: 500,
-            }}
-          >
-            👋 Hi, I'm
-          </Typography>
-          <Typography
-            sx={{
-              fontSize: { xs: '0.95rem', md: '1rem' },
-              color: 'white',
-              fontWeight: 600,
-            }}
-          >
+      <Container
+        disableGutters
+        maxWidth={false}
+        sx={{ maxWidth: '1000px', mx: 'auto', px: { xs: 2, md: 4 }, position: 'relative', zIndex: 10 }}
+      >
+        <Typography
+          sx={{
+            fontSize: { xs: '0.95rem', md: '1rem' },
+            color: 'rgba(255, 255, 255, 0.65)',
+            fontWeight: 500,
+            mb: { xs: 2.5, md: 3 },
+          }}
+        >
+          Hi, I'm{' '}
+          <Box component="span" sx={{ color: '#ffffff', fontWeight: 600 }}>
             Rizky Nugraha
-          </Typography>
-        </Box>
+          </Box>
+        </Typography>
 
         <Typography
           variant="h1"
           sx={{
-            fontSize: { xs: '3rem', md: '5rem', lg: '6rem' },
-            fontWeight: 800,
+            fontSize: { xs: '2.8rem', sm: '4rem', md: '5rem', lg: '5.6rem' },
+            fontWeight: 700,
             mb: { xs: 4, md: 5 },
-            lineHeight: { xs: 1.1, md: 1.15 },
-            letterSpacing: '-0.035em',
-            background: 'linear-gradient(135deg, #ffffff 0%, rgba(255, 255, 255, 0.9) 60%, rgba(255, 255, 255, 0.75) 100%)',
-            backgroundClip: 'text',
-            WebkitBackgroundClip: 'text',
-            WebkitTextFillColor: 'transparent',
-            filter: 'drop-shadow(0 0 20px rgba(255, 255, 255, 0.1))',
+            lineHeight: 1.08,
+            letterSpacing: '-0.03em',
+            color: '#ffffff',
+            textWrap: 'balance',
           }}
         >
           Fullstack Dev, GIS Engineer.
         </Typography>
 
-        <Box sx={{ mb: { xs: 5, md: 6 }, display: 'flex', flexDirection: 'column', gap: 1.5 }}>
-          <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
-            <Box
-              sx={{
-                width: 4,
-                height: 4,
-                borderRadius: '50%',
-                bgcolor: 'rgba(59, 130, 246, 0.8)',
-                boxShadow: '0 0 8px rgba(59, 130, 246, 0.4)',
-              }}
-            />
-            <Typography
-              sx={{
-                fontSize: { xs: '1.25rem', md: '1.5rem' },
-                fontWeight: 600,
-                color: 'white',
-                letterSpacing: '-0.01em',
-              }}
-            >
-              I focus on building your MVP.
-            </Typography>
-          </Box>
-          <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
-            <Box
-              sx={{
-                width: 4,
-                height: 4,
-                borderRadius: '50%',
-                bgcolor: 'rgba(16, 185, 129, 0.8)',
-                boxShadow: '0 0 8px rgba(16, 185, 129, 0.4)',
-              }}
-            />
-            <Typography
-              sx={{
-                fontSize: { xs: '1.25rem', md: '1.5rem' },
-                fontWeight: 600,
-                color: 'white',
-                letterSpacing: '-0.01em',
-              }}
-            >
-              You focus on growing it fast.
-            </Typography>
-          </Box>
+        <Box sx={{ mb: { xs: 4, md: 5 }, display: 'flex', flexDirection: 'column', gap: 1 }}>
+          <Typography
+            sx={{
+              fontSize: { xs: '1.2rem', md: '1.45rem' },
+              fontWeight: 500,
+              color: 'rgba(255, 255, 255, 0.92)',
+              letterSpacing: '-0.015em',
+            }}
+          >
+            I focus on building your MVP.
+          </Typography>
+          <Typography
+            sx={{
+              fontSize: { xs: '1.2rem', md: '1.45rem' },
+              fontWeight: 500,
+              color: 'rgba(255, 255, 255, 0.62)',
+              letterSpacing: '-0.015em',
+            }}
+          >
+            You focus on growing it fast.
+          </Typography>
         </Box>
 
         <Typography
           sx={{
-            fontSize: { xs: '1.05rem', md: '1.2rem' },
-            color: 'rgba(255, 255, 255, 0.8)',
+            fontSize: { xs: '1rem', md: '1.125rem' },
+            color: 'rgba(255, 255, 255, 0.72)',
             lineHeight: 1.7,
             fontWeight: 400,
-            letterSpacing: '0.005em',
+            maxWidth: '62ch',
           }}
         >
-          Developer with <Box component="span" sx={{ color: 'white', fontWeight: 600 }}>2+ years</Box> of experience building web and desktop applications,
-          focused on <Box component="span" sx={{ color: 'white', fontWeight: 600 }}>fast MVP delivery</Box> using modern tech to ensure
-          scalable, efficient solutions.
+          Developer with{' '}
+          <Box component="span" sx={{ color: '#ffffff', fontWeight: 600 }}>
+            2+ years
+          </Box>{' '}
+          of experience building web and desktop applications, focused on{' '}
+          <Box component="span" sx={{ color: '#ffffff', fontWeight: 600 }}>
+            fast MVP delivery
+          </Box>{' '}
+          using modern tech to ensure scalable, efficient solutions.
         </Typography>
       </Container>
     </Box>
